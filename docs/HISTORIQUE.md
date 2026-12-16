@@ -1,0 +1,59 @@
+# Historique local de TKOM-Modernization
+
+Les 55 commits du dépôt de travail, du plus récent au plus ancien. Les identifiants renvoient au dépôt local. Les changements V7 non commités figurent dans les sources de cet export.
+
+- `bb83cf8` Add safe parallel entity transform batch
+- `f7f953c` Use paired workers for broadphase fallback
+- `385a95e` Require packaged sibling runtime for attach helper
+- `0fa01ff` Tighten adaptive pipeline handoff economics
+- `6bf1126` Consolidate official Rebirth runtime validation
+- `71a1a07` Expose verified renderer replacement explicitly
+- `bb3d612` Avoid duplicate transform hook installation
+- `56612bc` Prefer current non-serial runtime in launcher
+- `7914185` Avoid serial Bullet handoff overhead
+- `183f486` Mark Bullet boundary as diagnostics only
+- `c39f6b5` Disable non-replacing Bullet boundary outside diagnostics
+- `4755f88` Connect Bullet MT capture boundary to Enforce Advance
+- `bcc16f3` Add Bullet multithread island dispatch adapter
+- `92389c8` Add Bullet multithread task scheduler adapter
+- `5af57d0` Add verified Bullet transform offset fast path
+- `34af2c0` Test Bullet transform patch host rejection
+- `97f4601` Expose Bullet transform activation in V6 launcher
+- `6fe501f` Make Bullet transform activation idempotent
+- `d89828e` Extend Bullet maintenance and transform paths
+- `0b7e1a6` Default scheduler to logical CPUs minus one
+- `90114eb` Fix scheduler graph races and scan active steal queues
+- `d76e646` Rotate scheduler steal victims to reduce contention
+- `13dba6a` Link Rebirth HUD against GDI
+- `eba5330` Add optional external Rebirth performance HUD
+- `31d1332` Restore explicit comparison gating in VM batch API
+- `658c5e5` Fix VM batch API call after worker tuning
+- `c4d74d8` Use physical-core default for CPU worker pool
+- `1b4c092` Use explicit game executable path in launcher
+- `f7ce759` Link Rebirth launcher against User32
+- `6d6d039` Add Rebirth launcher with reversible runtime loading
+- `a00d49b` Validate native comparison fusion and exclude regressing path from activation
+- `b745a3d` Batch mixed integer VM operations in the retail engine
+- `fffa2cd` Integrate reversible native VM addition batching in retail dispatch
+- `23b8e14` Execute parameterless Enforce instance method calls
+- `5c66388` Execute parameterless static Enforce script calls and returns
+- `b749765` Restore VM scalar and vector locals on frame returns
+- `2260c3a` Reconstruct VM frame stack and execute plain returns
+- `169a19c` Execute VM stack and instance operands against native Run programs
+- `00c2a1d` Execute Enforce arithmetic and mutable variable loops
+- `5543806` Execute Enforce data, conversion and comparison bytecode blocks
+- `44548d4` Add Enforce VM control-flow sequence interpreter
+- `b56eee6` Implement Enforce VM conditional branch helper
+- `29332f8` Exercise retail spatial node allocation and removal
+- `6892fec` Verify spatial insertion and updates below the root
+- `24f5945` Verify Bullet spatial transitions against retail code
+- `72be75a` Implement and exercise spatial hierarchy reference model
+- `bf0c057` Reconstruct retail VM and spatial layouts
+- `4cc4d9b` Map DEV and retail Enforce exports
+- `95baad3` Reconstruct Bullet transform adapters
+- `a8b40e7` Harden atomic DBVT control for TKOMCore 0.3
+- `b6c60d0` Add reversible retail DBVT maintenance control
+- `132e33d` Record live Enforce worker observations
+- `d721de8` Add reversible TKOMCore loader and map native job callers
+- `c253c1b` Build standalone multicore runtime and worker prototype
+- `85d6d4c` Initialize Take On Mars modernization research
